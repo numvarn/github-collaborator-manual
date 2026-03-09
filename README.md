@@ -95,4 +95,3 @@
 | 6 | คลิก **Add to repository** เพื่อยืนยัน |
 
 > **เคล็ดลับ:** ผู้ที่ถูกเพิ่มเป็น Collaborator จะได้รับสิทธิ์ **Write access** ซึ่งสามารถ push โค้ด, สร้าง branch, และแก้ไขไฟล์ใน Repository ได้
-# github-collaborator-manual
